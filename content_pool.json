@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28 09:55:33 +0900",
-  "version": "20261128",
+  "generated_at": "2026-11-29 08:49:57 +0900",
+  "version": "20261129",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
@@ -56,7 +56,8 @@
       ],
       "trend_tags": [
         "AI",
-        "生成AI"
+        "生成AI",
+        "健康"
       ],
       "ng_words": [
         "uncensored",
@@ -262,7 +263,8 @@
       ],
       "trend_tags": [
         "AI",
-        "生成AI"
+        "生成AI",
+        "健康"
       ],
       "ng_words": [
         "porn",
@@ -308,7 +310,8 @@
       ],
       "trend_tags": [
         "AI",
-        "生成AI"
+        "生成AI",
+        "健康"
       ],
       "ng_words": [],
       "caption_templates": [
