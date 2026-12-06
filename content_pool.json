@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05 08:34:52 +0900",
-  "version": "20261205",
+  "generated_at": "2026-12-06 10:32:06 +0900",
+  "version": "20261206",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
@@ -55,7 +55,6 @@
         "AIアート"
       ],
       "trend_tags": [
-        "ジム",
         "AI"
       ],
       "ng_words": [
@@ -84,7 +83,7 @@
         "これは仕上がりエグい。{tags}",
         "筋肉女子、やっぱ最高。{tags}",
         "バキバキ。でも美しい。{tags}",
-        "このジム×筋肉美、刺さる人には刺さる。{tags}",
+        "このAI×筋肉美、刺さる人には刺さる。{tags}",
         "継続は力なり。今日も積み上げ💪 {tags}",
         "Strong is beautiful💪 {tags}",
         "フォームも仕上がりも教科書級💪 {tags}",
@@ -103,9 +102,7 @@
             "strongwomen",
             "fitnessmotivation"
           ],
-          "trend_tags": [
-            "ジム"
-          ],
+          "trend_tags": [],
           "generic_trend_candidates": [],
           "generic_trend_max": 1,
           "max_hashtags": 7,
@@ -158,9 +155,7 @@
             "strongwomen",
             "fitnessmotivation"
           ],
-          "trend_tags": [
-            "ジム"
-          ],
+          "trend_tags": [],
           "generic_trend_candidates": [],
           "generic_trend_max": 1,
           "max_hashtags": 3,
@@ -189,9 +184,7 @@
             "strongwomen",
             "fitnessmotivation"
           ],
-          "trend_tags": [
-            "ジム"
-          ],
+          "trend_tags": [],
           "generic_trend_candidates": [],
           "generic_trend_max": 1,
           "max_hashtags": 3,
@@ -220,9 +213,7 @@
             "strongwomen",
             "fitnessmotivation"
           ],
-          "trend_tags": [
-            "ジム"
-          ],
+          "trend_tags": [],
           "generic_trend_candidates": [],
           "generic_trend_max": 1,
           "max_hashtags": 3,
@@ -269,7 +260,6 @@
         "AIイラスト"
       ],
       "trend_tags": [
-        "ジム",
         "AI"
       ],
       "ng_words": [
@@ -283,7 +273,7 @@
         "これは仕上がりエグい。{tags}",
         "筋肉女子、やっぱ最高。{tags}",
         "バキバキ。でも美しい。{tags}",
-        "このジム×筋肉美、刺さる人には刺さる。{tags}",
+        "このAI×筋肉美、刺さる人には刺さる。{tags}",
         "継続は力なり。今日も積み上げ💪 {tags}",
         "Strong is beautiful💪 {tags}",
         "しょーがないなぁ、特別に見せてあげる。{tags}",
@@ -315,7 +305,6 @@
         "AI美女"
       ],
       "trend_tags": [
-        "ジム",
         "AI"
       ],
       "ng_words": [],
@@ -325,7 +314,7 @@
         "これは仕上がりエグい。{tags}",
         "筋肉女子、やっぱ最高。{tags}",
         "バキバキ。でも美しい。{tags}",
-        "このジム×筋肉美、刺さる人には刺さる。{tags}",
+        "このAI×筋肉美、刺さる人には刺さる。{tags}",
         "継続は力なり。今日も積み上げ💪 {tags}",
         "Strong is beautiful💪 {tags}",
         "今日の作品、じっくり楽しんで。{tags}",
