@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 08:00:34 +0900",
-  "version": "20261207",
+  "generated_at": "2026-12-08 08:18:15 +0900",
+  "version": "20261208",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
@@ -56,8 +56,8 @@
       ],
       "trend_tags": [
         "AI",
-        "睡眠",
-        "美容"
+        "美容",
+        "睡眠"
       ],
       "ng_words": [
         "uncensored",
@@ -263,8 +263,8 @@
       ],
       "trend_tags": [
         "AI",
-        "睡眠",
-        "美容"
+        "美容",
+        "睡眠"
       ],
       "ng_words": [
         "porn",
@@ -310,8 +310,8 @@
       ],
       "trend_tags": [
         "AI",
-        "睡眠",
-        "美容"
+        "美容",
+        "睡眠"
       ],
       "ng_words": [],
       "caption_templates": [
