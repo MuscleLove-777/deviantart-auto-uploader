@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13 08:00:29 +0900",
-  "version": "20261213",
+  "generated_at": "2026-12-14 08:01:10 +0900",
+  "version": "20261214",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
@@ -56,6 +56,7 @@
       ],
       "trend_tags": [
         "AI",
+        "生成AI",
         "睡眠"
       ],
       "ng_words": [
@@ -262,6 +263,7 @@
       ],
       "trend_tags": [
         "AI",
+        "生成AI",
         "睡眠"
       ],
       "ng_words": [
@@ -308,6 +310,7 @@
       ],
       "trend_tags": [
         "AI",
+        "生成AI",
         "睡眠"
       ],
       "ng_words": [],
