@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14 08:01:10 +0900",
-  "version": "20261214",
+  "generated_at": "2026-12-15 08:02:53 +0900",
+  "version": "20261215",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
@@ -55,9 +55,7 @@
         "AIアート"
       ],
       "trend_tags": [
-        "AI",
-        "生成AI",
-        "睡眠"
+        "AI"
       ],
       "ng_words": [
         "uncensored",
@@ -262,9 +260,7 @@
         "AIイラスト"
       ],
       "trend_tags": [
-        "AI",
-        "生成AI",
-        "睡眠"
+        "AI"
       ],
       "ng_words": [
         "porn",
@@ -309,9 +305,7 @@
         "AI美女"
       ],
       "trend_tags": [
-        "AI",
-        "生成AI",
-        "睡眠"
+        "AI"
       ],
       "ng_words": [],
       "caption_templates": [
