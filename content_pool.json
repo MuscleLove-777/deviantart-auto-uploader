@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 08:00:26 +0900",
-  "version": "20261220",
+  "generated_at": "2026-12-21 08:18:06 +0900",
+  "version": "20261221",
   "rules": {
     "generic_trend_max": 1,
     "hashlike_ban": true,
